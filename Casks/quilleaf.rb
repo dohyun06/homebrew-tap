@@ -1,11 +1,14 @@
 cask "quilleaf" do
-  version "0.2.4"
-  sha256 "f5c2f9d70cb46c01288df1751789b48f56dc4f299163901eabfdb790ddebb699"
+  version "0.5.0"
+  sha256 "bfea8885a84face25b1108b0b679f5df210745b6d3152a720bcd3fcd3388805b"
 
-  url "https://github.com/dohyun06/quilleaf-releases/releases/download/v#{version}/quilleaf_#{version}_universal.dmg"
+  url "https://github.com/dohyun06/quilleaf-releases/releases/download/v#{version}/quilleaf_#{version}_aarch64.dmg"
   name "quilleaf"
   desc "Markdown notes app"
   homepage "https://github.com/dohyun06/quilleaf-releases"
+
+  # shortcut: no Intel dmg while releases are built by hand on an Apple Silicon Mac; restore `arch` once CI builds both
+  depends_on arch: :arm64
 
   app "quilleaf.app"
 
