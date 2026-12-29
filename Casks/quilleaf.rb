@@ -1,6 +1,6 @@
 cask "quilleaf" do
-  version "0.12.7"
-  sha256 "771b1e458aae82ca4bdc6a1fe3a4c2fa0c3e6453b5296db3c94786790fe38472"
+  version "0.12.8"
+  sha256 "dd675dfe5fe4c0f22304fc30700eec0b8d055de0ef31d728149e0473fd94fa18"
 
   url "https://github.com/dohyun06/quilleaf-releases/releases/download/v#{version}/quilleaf_#{version}_aarch64.dmg"
   name "quilleaf"
